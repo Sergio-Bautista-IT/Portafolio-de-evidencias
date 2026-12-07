@@ -1,0 +1,98 @@
+{
+  "vm": [
+    {
+      "name": "web-server",
+      "os": "Ubuntu 24.04",
+      "cpu": "2",
+      "ram": "4",
+      "disk": "30",
+      "ssh": "restricted",
+      "web": true,
+      "id": "mxdpkap9ywa0nl",
+      "status": "En ejecución"
+    }
+  ],
+  "apps": [
+    {
+      "name": "portal de una empresa",
+      "runtime": "Node.js",
+      "version": "1.0.0",
+      "id": "mxdpomxfp9uf21",
+      "https": true,
+      "status": "Disponible"
+    }
+  ],
+  "users": [
+    {
+      "name": "juan perez",
+      "email": "juan@tienditaexample.com",
+      "license": "Business Standard",
+      "mfa": true,
+      "id": "mxdq04wwmaxoew"
+    }
+  ],
+  "answers": {},
+  "tickets": {
+    "0": true,
+    "1": true,
+    "2": true
+  },
+  "logs": [
+    {
+      "time": "12/7/2026, 3:32:02 PM",
+      "msg": "Ticket resuelto: Servidor expuesto a Internet"
+    },
+    {
+      "time": "12/7/2026, 2:26:07 PM",
+      "msg": "Ticket resuelto: Cuenta sin protección"
+    },
+    {
+      "time": "12/7/2026, 2:26:03 PM",
+      "msg": "Usuario creado: juan perez"
+    },
+    {
+      "time": "12/7/2026, 2:17:51 PM",
+      "msg": "Ticket resuelto: Aplicación sin desplegar"
+    },
+    {
+      "time": "12/7/2026, 2:17:44 PM",
+      "msg": "app-https · portal de una empresa"
+    },
+    {
+      "time": "12/7/2026, 2:17:07 PM",
+      "msg": "Despliegue simulado: portal de una empresa"
+    },
+    {
+      "time": "12/7/2026, 2:16:24 PM",
+      "msg": "Ticket resuelto: Servidor expuesto a Internet"
+    },
+    {
+      "time": "12/7/2026, 2:16:17 PM",
+      "msg": "vm-ssh · web-server"
+    },
+    {
+      "time": "12/7/2026, 2:16:13 PM",
+      "msg": "vm-toggle · web-server"
+    },
+    {
+      "time": "12/7/2026, 2:16:00 PM",
+      "msg": "vm-toggle · web-server"
+    },
+    {
+      "time": "12/7/2026, 2:14:49 PM",
+      "msg": "vm-toggle · web-server"
+    },
+    {
+      "time": "12/7/2026, 2:14:43 PM",
+      "msg": "vm-ssh · web-server"
+    },
+    {
+      "time": "12/7/2026, 2:14:38 PM",
+      "msg": "vm-toggle · web-server"
+    },
+    {
+      "time": "12/7/2026, 2:13:44 PM",
+      "msg": "Instancia creada: web-server"
+    }
+  ]
+}
